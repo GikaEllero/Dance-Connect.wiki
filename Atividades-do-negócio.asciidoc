@@ -1,0 +1,19 @@
+## Atividades realizadas
+### Cliente
+* Faz o cadastro na plataforma
+* Busca a modalidade de dança de interesse
+* Comunica o estúdio / professor de sua escolha
+* Realiza o pagamento da aula
+* Avalia a aula realizada
+
+### Estudio/Professor
+* Faz o cadastro na plataforma
+* Especifica as modalidades de dança em que atua
+* Cadastra os horários de aula e os respectivos preços
+* Confirma o agendamento dos alunos
+
+### Dance Connect
+* Valida as informações coletadas dos clientes e estúdios
+* Notifica ambas as partes sobre os agendamentos de aula
+* Administra se a aula foi realizada para liberar o pagamento
+* Oferece suporte para eventuais problemas
