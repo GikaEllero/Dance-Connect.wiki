@@ -1,3 +1,10 @@
+# Home e Cadastro
+
+
+![cadastro](https://user-images.githubusercontent.com/82329998/190234638-23150a36-14c7-4a83-82ac-fe2c8d0f5d56.png)
+### Analisando o perfil
+![analisando ](https://user-images.githubusercontent.com/82329998/190234667-be76c9eb-9675-4936-9958-1d07be5262dd.png)
+
 # Processo de Solicitação de Aula
 
 ![Primeira](https://user-images.githubusercontent.com/82329998/190209700-fc646f9b-a4e3-4a54-a803-253612b8a068.png)
