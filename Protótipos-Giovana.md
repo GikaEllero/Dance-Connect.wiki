@@ -12,6 +12,4 @@
 ![se_for_Sim](https://user-images.githubusercontent.com/82329998/190214162-05b213be-519f-45a1-9d52-f8b65e3a3c70.png)
 
 
-# Dia da Aula
 
-![dia_aula](https://user-images.githubusercontent.com/82329998/190234268-e609ae3e-c9b6-4824-b40e-662387912526.png)
