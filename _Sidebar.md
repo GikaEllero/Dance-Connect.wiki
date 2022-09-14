@@ -6,6 +6,7 @@
 Anna
 > * [Home e Cadastro](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Anna#home-e-cadastro)
 > * [Processo de Solicitação de Aula](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Anna#processo-de-solicita%C3%A7%C3%A3o-de-aula)
+> * [Dia da Aula](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Anna#dia-da-aula)
 
 Giovana
 > * [Cadastro Professor](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Giovana#cadastro-professorest%C3%BAdio)
