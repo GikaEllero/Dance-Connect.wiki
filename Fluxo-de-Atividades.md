@@ -1,3 +1,7 @@
 
-![image](https://user-images.githubusercontent.com/112666623/188027723-0167394d-1843-44e6-ab98-945e87eccdc0.png)
-![Screen Shot 2022-09-04 at 23 33 19](https://user-images.githubusercontent.com/82329998/188350008-734fb846-05ad-4556-917a-1f355029bad2.png)
+![image](https://user-images.githubusercontent.com/112666623/190527697-a7054169-78b9-4386-978a-c7c940b6b740.png)
+
+![image](https://user-images.githubusercontent.com/112666623/190527741-dd261679-173f-4607-b3d5-eefff5f8c852.png)
+
+![image](https://user-images.githubusercontent.com/112666623/190527766-a316c63a-8652-4f48-b1f9-32c3130545aa.png)
+
