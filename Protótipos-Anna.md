@@ -12,4 +12,4 @@
 
 
 # Dia da Aula
-![04](https://user-images.githubusercontent.com/82329998/191081258-aa34ca91-51b7-4a9e-b424-fa6da4fcb94f.png)
+![04](https://user-images.githubusercontent.com/82329998/191082076-191ab92c-d2a0-4559-85ef-6f10a27216e6.png)
