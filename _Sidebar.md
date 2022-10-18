@@ -15,4 +15,4 @@ Giovana
 ### 💬 Casos de Uso 💬
  * [Casos de Uso](https://github.com/GikaEllero/Dance-Connect/wiki/Casos-de-Uso)
  * Diagrama Giovana
- * Diagrama Anna
+ * [Diagrama de Caso de Uso - Anna](https://github.com/GikaEllero/Dance-Connect/wiki/Diagrama-de-Caso-de-Uso-(Anna))
