@@ -1,5 +1,25 @@
 ## CUS01
 
+Identificação | CUS01
+-- | --
+Nome | Agendamento da Aula
+Sumario | Processo onde o aluno agenda uma aula
+Pré-condição | Não ter outra aula agendada naquele horário
+Pós-condição | Professor analisa o agendamento
+Atores | Sistema, Aluno
+
+### CUS01 - Fluxo Normal
+Aluno | Sistema
+-- | --
+1.O aluno entra no agendamento de aula | ----
+---- | 2.O sistema mostra os estilos de dança disponíveis
+3.O aluno seleciona um estilo | ----
+---- | 4.O sistema mostra as opções para aula presencial ou web
+5.O aluno seleciona a opção desejada | ----
+---- | 6.O sistema mostra os professores disponíveis
+7.O aluno escolhe um professor | ----
+---- | 8.O sistema mostra as datas e horários disponíveis
+9.O aluno seleciona uma data e horário | ----
 
 ## CUS02
 
