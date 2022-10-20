@@ -1,6 +1,7 @@
 ### 💃 Dance Connect 💃
 * [Atividades do Negócio](https://github.com/GikaEllero/Dance-Connect/wiki/Atividades-do-neg%C3%B3cio)
 * [Fluxo de Atividades](https://github.com/GikaEllero/Dance-Connect/wiki/Fluxo-de-Atividades)
+* [Casos de Uso](https://github.com/GikaEllero/Dance-Connect/wiki/Casos-de-Uso)
 
 ### 📱 Protótipos 📱
 Anna
@@ -12,7 +13,8 @@ Giovana
  * [Cadastro Professor](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Giovana#cadastro-professorest%C3%BAdio)
  * [Instrutor Sugere Outro Horário](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Giovana#instrutor-sugere-outro-hor%C3%A1rio)
 
-### 💬 Casos de Uso 💬
- * [Casos de Uso](https://github.com/GikaEllero/Dance-Connect/wiki/Casos-de-Uso)
- * [Diagrama de Caso de Uso - Giovana](https://github.com/GikaEllero/Dance-Connect/wiki/Diagrama-de-Caso-de-Uso-(Giovana))
- * [Diagrama de Caso de Uso - Anna](https://github.com/GikaEllero/Dance-Connect/wiki/Diagrama-de-Caso-de-Uso-(Anna))
+### 💬 Especificações de Casos de Uso 💬
+ * [CUS01 - Agendamento da Aula](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus01)
+ * [CUS02 - Analise do Agendamento](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus02)
+ * [CUS03](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus03)
+ * [CUS04](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus04)
