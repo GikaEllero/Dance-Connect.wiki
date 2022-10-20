@@ -18,3 +18,4 @@ Giovana
  * [CUS02 - Analise do Agendamento](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus02)
  * [CUS03](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus03)
  * [CUS04](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus04)
+ * [CUS05](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus05)
