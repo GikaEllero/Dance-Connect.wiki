@@ -98,8 +98,8 @@ Atores | Sistema, Aluno, Professor
 Aluno | Sistema | Professor
 ----| ---- | ----
 ----| 1.O Sistema disponibiliza o código de verificação para o professor e aluno 5 minutos antes da aula.| ----
-2.O Aluno digita o código que o sistema disponibilizou para o professor| ---- | ----
-----| ---- | 3.O Professor digita o código que o sistema disponibilizou para o aluno.
+2.O Aluno digita corretamente o código que o sistema disponibilizou para o professor| ---- | ----
+----| ---- | 3.O Professor digita corretamente o código que o sistema disponibilizou para o aluno.
 ----| 4.O Sistema valida os códigos, se corretos, libera o pagamento do professor e disponibiliza a tela de avaliação do professor para o Aluno. | ----
 ----| ---- |5.O professor recebe o pagamento.
 6.O Aluno avalia a aula recebida| ---- |----
@@ -107,8 +107,9 @@ Aluno | Sistema | Professor
 ### CUS05 - Fluxo de Exceção
 Aluno | Sistema | Professor
 ----| ---- | ----
-4.1.O código de validação está incorreto| ---- | ----
-----| ---- | 4.2.O código de validação está incorreto
+4.1.O Aluno digita código de validação incorreto| ---- | ----
+----| ---- | 4.2.O Professor digita código de validação incorreto
+----| 4.3.O Sistema sinaliza a digitação incorreta| ----
 ----| 4.3.Retorna ao ponto 2 e 3 do fluxo normal do CSU05| ----
 
 
