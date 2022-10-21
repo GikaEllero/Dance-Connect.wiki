@@ -17,5 +17,5 @@ Giovana
  * [CUS01 - Agendamento da Aula](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus01)
  * [CUS02 - Analise do Agendamento](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus02)
  * [CUS03 - Pagamento da Aula](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus03)
- * [CUS04](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus04)
- * [CUS05](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus05)
+ * [CUS04 - Visualização das Aulas](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus04)
+ * [CUS05 - Confirmação da Aula Realizada](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus05)
