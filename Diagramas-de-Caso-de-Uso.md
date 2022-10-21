@@ -98,9 +98,11 @@ Atores | Sistema, Aluno, Professor
 Aluno | Sistema | Professor
 ----| ---- | ----
 ----| 1.O Sistema disponibiliza o código de verificação para o professor e aluno 5 minutos antes da aula.| ----
+
 2. O Aluno digita o código que o sistema disponibilizou para o professor| ---- | ---
+
 ---- | ---- | 3.O Professor digita o código que o sistema disponibilizou para o aluno.
+
 ---- | 4. O Sistema valida os códigos, liberando o pagamento do professor e disponibilizando a tela de avaliação do professor para o Aluno.| ----
----- |----| 6. O Professor recebe o pagamento.
 
 Anna Beatriz
