@@ -65,18 +65,23 @@ Identificação | CUS03
 -- | --
 Nome | Pagamento da aula
 Sumario | Aluno realiza o pagamento das aulas agendadas
-Pré-condição | As aulas estarem agendadas e aprovadas pelo professor
+Pré-condição | As aulas estarem pré-agendadas e aprovadas pelo professor
 Pós-condição | O pagamento precisa ser aprovado.
 Atores | Sistema, Aluno
 
 ### CUS03 - Fluxo Normal
 Sistema | Aluno
 -- | --
-1.A aula foi disponibilizada para pagamento| ----
-----| 2. O Aluno seleciona a forma que gostaria de pagar.
----- | 3.O Aluno realiza o pagamento.
-4.O sistema registra o pagamento e confirma para o aluno o pagamento realizado. | ----
----- | 5.O sistema redireciona o aluno para a tela de pagamento da aula
+1.A aula foi disponibilizada para pagamento durante tempo determinado.| ----
+----| 2. O Aluno seleciona a forma que gostaria de pagar e realiza o pagamento.
+3.O sistema registra o pagamento e confirma o recebimento para o Aluno. | ----
+
+### CUS03 - Fluxo de Exceção
+Aluno | Sistema
+-- | --
+3.4.1.O aluno não realiza o pagamento no tempo determinado. | ----
+---- | 3.4.2 O Sistema avisa a falta do pagamento e cancela a aula pré agendada.
+---- | 3.4.3.Retorna ao início do fluxo CSU01
 
 ## CUS04
 
