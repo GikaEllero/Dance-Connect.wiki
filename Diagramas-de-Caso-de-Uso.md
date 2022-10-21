@@ -64,10 +64,20 @@ Giovana Ellero
 Identificação | CUS03
 -- | --
 Nome | Pagamento da aula
-Sumario | Cliente realiza o pagamento das aulas agendadas
+Sumario | Aluno realiza o pagamento das aulas agendadas
 Pré-condição | As aulas estarem agendadas e aprovadas pelo professor
 Pós-condição | O pagamento precisa ser aprovado.
 Atores | Sistema, Aluno
+
+### CUS03 - Fluxo Normal
+Sistema | Aluno
+-- | --
+1.A aula foi disponibilizada para pagamento| ----
+----| 2. O Aluno seleciona a forma que gostaria de pagar.
+---- | 3.O Aluno realiza o pagamento.
+4.O sistema registra o pagamento e confirma para o aluno o pagamento realizado. | ----
+---- | 5.O sistema redireciona o aluno para a tela de pagamento da aula
+
 ## CUS04
 
 ## CUS05
