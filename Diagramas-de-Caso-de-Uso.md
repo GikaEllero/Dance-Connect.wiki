@@ -81,10 +81,24 @@ Aluno | Sistema
 -- | --
 3.4.1.O aluno não realiza o pagamento no tempo determinado. | ----
 ---- | 3.4.2 O Sistema avisa a falta do pagamento e cancela a aula pré agendada.
----- | 3.4.3.Retorna ao início do fluxo CSU01
+---- | 3.4.3.Retorna ao início do fluxo normal do CSU01
 
 ## CUS04
 
 ## CUS05
+Identificação | CUS05
+-- | --
+Nome | Confirmação da aula realizada.
+Sumario | Confirmação se a aula foi realizada e aproveitada pelo aluno e professor.
+Pré-condição | A aula estar agendada/paga e ter sido realizada.
+Pós-condição | O Aluno e professor precisam ter preenchido o código corretamente.
+Atores | Sistema, Aluno, Professor
+
+### CUS05 - Fluxo Normal
+Aluno | Sistema | Professor
+-- | -- |
+1.A aula foi disponibilizada para pagamento durante tempo determinado.| ----  |
+----| 2. O Aluno seleciona a forma que gostaria de pagar e realiza o pagamento. |
+3.O sistema registra o pagamento e confirma o recebimento para o Aluno. | ---- |
 
 Anna Beatriz
