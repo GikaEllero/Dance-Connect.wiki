@@ -61,7 +61,13 @@ Giovana Ellero
 
 ***
 ## CUS03
-
+Identificação | CUS03
+-- | --
+Nome | Pagamento da aula
+Sumario | Cliente realiza o pagamento das aulas agendadas
+Pré-condição | As aulas estarem agendadas e aprovadas pelo professor
+Pós-condição | O pagamento precisa ser aprovado.
+Atores | Sistema, Aluno
 ## CUS04
 
 ## CUS05
