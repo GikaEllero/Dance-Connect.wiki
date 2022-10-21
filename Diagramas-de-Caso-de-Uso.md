@@ -97,7 +97,7 @@ Atores | Sistema, Aluno, Professor
 ### CUS05 - Fluxo Normal
 Aluno | Sistema | Professor
 -- | -- | ---
-1.A aula foi disponibilizada para pagamento durante tempo determinado.| ----  | ---
+---| 1.No dia da aula, o Sistema manda e-mail com as instruções para o Aluno e disponibiliza o código de verificação 5min antes da aula começar.| ---
 ----| 2. O Aluno seleciona a forma que gostaria de pagar e realiza o pagamento. | ---
 3.O sistema registra o pagamento e confirma o recebimento para o Aluno. | ---- | ----
 
