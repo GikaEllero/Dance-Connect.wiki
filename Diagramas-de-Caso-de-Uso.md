@@ -104,7 +104,12 @@ Aluno | Sistema | Professor
 ----| ---- |5.O professor recebe o pagamento.
 6.O Aluno avalia a aula recebida| ---- |----
 
-
+### CUS05 - Fluxo de Exceção
+Aluno | Sistema | Professor
+----| ---- | ----
+4.1.O código de validação está incorreto| ---- | ----
+----| ---- | 4.2.O código de validação está incorreto
+----| 4.3.Retorna ao ponto 2 e 3 do fluxo normal do CSU05| ----
 
 
 
