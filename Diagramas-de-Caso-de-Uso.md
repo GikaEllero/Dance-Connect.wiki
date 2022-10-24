@@ -85,6 +85,21 @@ Aluno | Sistema
 
 ## CUS04
 
+Identificação | CUS04
+-- | --
+Nome | Pagamento da aula
+Sumario | Visualizar todas as aulas
+Pré-condição | As aulas estarem agendadas.
+Pós-condição | As aulas terem sido realizadas.
+Atores | Sistema, Aluno, Professor
+
+### CUS04 - Fluxo Normal
+Aluno | Sistema | Professor
+----| O sistema atualiza as aulas agendadas e disponibiliza na tela de início a aula mais próxima. | ----
+O Aluno verifica quais as próximas aulas que tem que comparecer.| ---- | ----
+----| ---- | O professor pode verificar quais serão as próximas aulas.
+----| Assim que a aula foi realizada, o sistema muda essa aula a tela histórico e disponibiliza a aula mais próxima a data atual na tela inicial. | ----
+
 ## CUS05
 Identificação | CUS05
 -- | --
