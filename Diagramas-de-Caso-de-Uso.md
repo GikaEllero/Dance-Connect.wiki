@@ -95,10 +95,11 @@ Atores | Sistema, Aluno, Professor
 
 ### CUS04 - Fluxo Normal
 Aluno | Sistema | Professor
-----| O sistema atualiza as aulas agendadas e disponibiliza na tela de início a aula mais próxima. | ----
-O Aluno verifica quais as próximas aulas que tem que comparecer.| ---- | ----
-----| ---- | O professor pode verificar quais serão as próximas aulas.
-----| Assim que a aula foi realizada, o sistema muda essa aula a tela histórico e disponibiliza a aula mais próxima a data atual na tela inicial. | ----
+----| ---- | ----
+----| 1.O sistema atualiza as aulas agendadas, e disponibiliza na tela de início a aula mais próxima| ----
+2.O Aluno verifica quais as próximas aulas que tem que comparecer| ---- | ----
+----| ---- |3.O professor verifica quais serão as próximas aulas
+----|4.Assim que a aula foi realizada, o sistema muda essa aula para a tela histórico e disponibiliza a aula agendada mais próxima na tela inicial. | ----
 
 ## CUS05
 Identificação | CUS05
@@ -117,7 +118,7 @@ Aluno | Sistema | Professor
 ----| ---- | 3.O Professor digita corretamente o código que o sistema disponibilizou para o aluno.
 ----| 4.O Sistema valida os códigos, se corretos, libera o pagamento do professor e disponibiliza a tela de avaliação do professor para o Aluno. | ----
 ----| ---- |5.O professor recebe o pagamento.
-6.O Aluno avalia a aula recebida| ---- |----
+6.O Aluno avalia a aula do professor.| ---- |----
 
 ### CUS05 - Fluxo de Exceção
 Aluno | Sistema | Professor
