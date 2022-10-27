@@ -53,7 +53,7 @@ Aluno | Sistema | Professor
 Aluno | Sistema
 -- | --
 3.4.1.O aluno não concorda com o horário solicitado para o professor | ----
-3.4.2.O aluno sugere um outro horário | ----
+3.4.2.O aluno escolhe um outro horário | ----
 ---- | 3.4.3.Retorna ao início do fluxo normal
 
 
