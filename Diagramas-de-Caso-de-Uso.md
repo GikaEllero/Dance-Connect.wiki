@@ -107,7 +107,7 @@ Identificação | CUS05
 Nome | Confirmação da aula realizada.
 Sumario | Confirmação se a aula foi realizada e aproveitada pelo aluno e professor.
 Pré-condição | A aula ter sido realizada.
-Pós-condição | O Aluno e professor precisam ter preenchido o código corretamente.
+Pós-condição | ----
 Atores | Sistema, Aluno, Professor
 
 ### CUS05 - Fluxo Normal
