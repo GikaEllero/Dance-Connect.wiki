@@ -38,7 +38,7 @@ Sistema | Professor
 2.O sistema apresenta todas as aulas pendentes | ----
 ---- | 3.O professor concorda com o horário solicitado
 4.O sistema notifica o aluno de que a aula foi confirmada | ----
----- | 5.O sistema redireciona o aluno para a tela de pagamento da aula
+5.O sistema redireciona o aluno para a tela de pagamento da aula | ----
 
 ### CUS02 - Fluxo Alternativo
 Aluno | Sistema | Professor
