@@ -106,7 +106,7 @@ Identificação | CUS05
 -- | --
 Nome | Confirmação da aula realizada.
 Sumario | Confirmação se a aula foi realizada e aproveitada pelo aluno e professor.
-Pré-condição | A aula estar agendada/paga e ter sido realizada.
+Pré-condição | A aula ter sido realizada.
 Pós-condição | O Aluno e professor precisam ter preenchido o código corretamente.
 Atores | Sistema, Aluno, Professor
 
