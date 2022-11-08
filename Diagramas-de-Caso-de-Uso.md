@@ -41,21 +41,11 @@ Sistema | Professor
 5.O sistema redireciona o aluno para a tela de pagamento da aula | ----
 
 ### CUS02 - Fluxo Alternativo
-Aluno | Sistema | Professor
--- | -- | --
----- | ---- | 3.1. O professor não concorda com o horário solicitado
----- | ---- | 3.2.O professor sugere um novo horário para o aluno
----- | 3.3.O sistema notifica o aluno que o professor sugeriu um novo horário | ----
-3.4.O aluno concorda com o horário solicitado para o professor | ---- | ---- 
----- | 3.5.O sistema redireciona o aluno para a tela de pagamento da aula | ----
-
-### CUS02 - Fluxo de Exceção
-Aluno | Sistema
+Sistema | Professor
 -- | --
-3.4.1.O aluno não concorda com o horário solicitado para o professor | ----
-3.4.2.O aluno escolhe um outro horário | ----
----- | 3.4.3.Retorna ao início do fluxo normal
-
+---- | 3.1. O professor não concorda com o horário solicitado
+---- | 3.2.O professor sugere um novo horário para o aluno
+3.3.O sistema notifica o aluno que o professor sugeriu um novo horário | ----
 
 Giovana Ellero
 
