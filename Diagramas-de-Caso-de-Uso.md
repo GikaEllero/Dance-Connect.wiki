@@ -6,7 +6,7 @@ Nome | Agendamento da Aula
 Sumario | Processo onde o aluno agenda uma aula
 Pré-condição | Não ter outra aula agendada naquele horário
 Pós-condição | Professor analisa o agendamento
-Atores | Sistema, Aluno
+Atores | Aluno
 
 ### CUS01 - Fluxo Normal
 Aluno | Sistema
@@ -29,7 +29,7 @@ Nome | Analise de Agendamento
 Sumario | Processo onde o professor analisa o agendamento da aula
 Pré-condição | Ter algum agendamento solicitado por um aluno
 Pós-condição | Pagamento da aula pelo aluno
-Atores | Sistema, Professor
+Atores | Professor
 
 ### CUS02 - Fluxo Normal
 Sistema | Professor
@@ -67,7 +67,7 @@ Nome | Pagamento da aula
 Sumario | Aluno realiza o pagamento das aulas agendadas
 Pré-condição | As aulas estarem pré-agendadas e aprovadas pelo professor
 Pós-condição | O pagamento precisa ser aprovado.
-Atores | Sistema, Aluno
+Atores | Aluno
 
 ### CUS03 - Fluxo Normal
 Sistema | Aluno
@@ -91,7 +91,7 @@ Nome | Pagamento da aula
 Sumario | Visualizar todas as aulas
 Pré-condição | As aulas estarem agendadas.
 Pós-condição | As aulas terem sido realizadas.
-Atores | Sistema, Aluno, Professor
+Atores | Aluno, Professor
 
 ### CUS04 - Fluxo Normal
 Aluno | Sistema | Professor
@@ -108,7 +108,7 @@ Nome | Confirmação da aula realizada.
 Sumario | Confirmação se a aula foi realizada e aproveitada pelo aluno e professor.
 Pré-condição | A aula ter sido realizada.
 Pós-condição | ----
-Atores | Sistema, Aluno, Professor
+Atores | Aluno, Professor
 
 ### CUS05 - Fluxo Normal
 Aluno | Sistema | Professor
