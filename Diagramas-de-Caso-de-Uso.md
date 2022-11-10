@@ -81,15 +81,14 @@ Nome | Pagamento da aula
 Sumario | Visualizar todas as aulas
 Pré-condição | As aulas estarem agendadas.
 Pós-condição | As aulas terem sido realizadas.
-Atores | Aluno, Professor
+Atores | Ator
 
 ### CUS04 - Fluxo Normal
-Aluno | Sistema | Professor
-----| ---- | ----
-----| 1.O sistema atualiza as aulas agendadas, e disponibiliza na tela de início a aula mais próxima| ----
-2.O Aluno verifica quais as próximas aulas que tem que comparecer| ---- | ----
-----| ---- |3.O professor verifica quais serão as próximas aulas
-----|4.Assim que a aula foi realizada, o sistema muda essa aula para a tela histórico e disponibiliza a aula agendada mais próxima na tela inicial. | ----
+Ator | Sistema
+----| ----
+----| 1.O sistema atualiza as aulas agendadas, e disponibiliza na tela de início a aula mais próxima
+2.O Ator verifica quais as próximas aulas que tem que comparecer| ----
+----|4.Assim que a aula foi realizada, o sistema muda essa aula para a tela histórico e disponibiliza a aula agendada mais próxima na tela inicial.
 
 ## CUS05
 Identificação | CUS05
