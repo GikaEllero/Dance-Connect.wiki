@@ -62,16 +62,17 @@ Atores | Aluno
 ### CUS03 - Fluxo Normal
 Sistema | Aluno
 -- | --
-1.A aula foi disponibilizada para pagamento durante tempo determinado.| ----
-----| 2. O Aluno seleciona a forma que gostaria de pagar e realiza o pagamento.
-3.O sistema registra o pagamento e confirma o recebimento para o Aluno. | ----
+1.A aula é disponibilizada para pagamento, na tela de agendamentos, durante tempo determinado.| ----
+----| 2. O Aluno escolhe a aula que está disponível e que deseja realizar o pagamento.
+----| 3. O aluno seleciona a forma de pagamento e finaliza o mesmo.
+4.O sistema registra o pagamento e confirma o recebimento para o Aluno. | ----
 
 ### CUS03 - Fluxo de Exceção
 Aluno | Sistema
 -- | --
-3.4.1.O aluno não realiza o pagamento no tempo determinado. | ----
----- | 3.4.2 O Sistema avisa a falta do pagamento e cancela a aula pré agendada.
----- | 3.4.3.Retorna ao início do fluxo normal do CSU01
+2.1.O aluno não realiza o pagamento no tempo determinado. | ----
+---- | 2.2 O Sistema avisa a falta do pagamento e cancela a aula pré agendada.
+---- | 2.3.Retorna ao início do fluxo normal do CSU01
 
 ## CUS04
 
