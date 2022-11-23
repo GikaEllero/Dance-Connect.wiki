@@ -8,7 +8,9 @@
  * [Processo de Solicitação de Aula](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Anna#processo-de-solicita%C3%A7%C3%A3o-de-aula)
  * [Dia da Aula](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Anna#dia-da-aula)
  * [Cadastro Professor](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Giovana#cadastro-professorest%C3%BAdio)
+ * [Análise do Professor](https://github.com/GikaEllero/Dance-Connect/wiki/Análise-do-Professor)
  * [Instrutor Sugere Outro Horário](https://github.com/GikaEllero/Dance-Connect/wiki/Prot%C3%B3tipos-Giovana#instrutor-sugere-outro-hor%C3%A1rio)
+
 
 ### 💬 Especificações de Casos de Uso 💬
  * [CUS01 - Agendamento da Aula](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus01)
