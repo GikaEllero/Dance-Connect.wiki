@@ -32,20 +32,20 @@ Pós-condição | Pagamento da aula pelo aluno
 Atores | Professor
 
 ### CUS02 - Fluxo Normal
-Sistema | Professor
+Professor | Sistema
 -- | --
----- | 1.O professor solicita a lista de aulas pendentes aprovação.
-2.O sistema apresenta todas as aulas pendentes | ----
----- | 3.O professor seleciona a aula que quer analisar e concorda com o horário solicitado
-4.O sistema notifica o professor de que a aula foi confirmada | ----
-5.O sistema atualiza e disponibiliza as aulas aprovadas pelo professor| ----
+1.O professor solicita a lista de aulas pendentes aprovação. | ---- 
+---- | 2.O sistema apresenta todas as aulas pendentes
+3.O professor seleciona a aula que quer analisar e concorda com o horário solicitado | ----
+---- | 4.O sistema notifica o professor de que a aula foi confirmada
+---- | 5.O sistema atualiza e disponibiliza as aulas aprovadas pelo professor
 
 ### CUS02 - Fluxo Alternativo
-Sistema | Professor
+Professor | Sistema
 -- | --
----- | 3.1. O professor não concorda com o horário solicitado
----- | 3.2.O professor sugere um novo horário para a aula
-3.3.O sistema notifica o professor que a nova sugestão de horário foi enviada | ----
+3.1. O professor não concorda com o horário solicitado | ----
+3.2.O professor sugere um novo horário para a aula | ----
+---- | 3.3.O sistema notifica o professor que a nova sugestão de horário foi enviada
 
 Giovana Ellero
 
@@ -60,12 +60,13 @@ Pós-condição | O pagamento precisa ser aprovado.
 Atores | Aluno
 
 ### CUS03 - Fluxo Normal
-Sistema | Aluno
+Aluno | Sistema
 -- | --
-1.A aula é disponibilizada para pagamento, na tela de agendamentos| ----
-----| 2. O Aluno escolhe a aula que está disponível para pagamento, e que deseja pagar.
-----| 3. O aluno seleciona a forma de pagamento e finaliza o mesmo.
-4.O sistema registra o pagamento e confirma o recebimento para o Aluno. | ----
+----| 1.A aula é disponibilizada para pagamento, na tela de agendamentos
+2.O Aluno escolhe a aula que está disponível para pagamento, e que deseja pagar.| ----
+3.O aluno seleciona a forma de pagamento e finaliza o mesmo.| ----
+---- | 4.O sistema registra o pagamento e confirma o recebimento para o Aluno.
+
 
 ### CUS03 - Fluxo de Exceção
 Aluno | Sistema
