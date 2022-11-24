@@ -20,6 +20,8 @@ Aluno | Sistema
 7.O aluno escolhe um professor | ----
 ---- | 8.O sistema mostra as datas e horários disponíveis
 9.O aluno seleciona uma data e horário | ----
+---- | 10. Sistema confirma o pré-agendamento 
+
 
 ## CUS02
 
