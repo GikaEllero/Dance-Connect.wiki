@@ -81,7 +81,7 @@ Aluno | Sistema
 
 Identificação | CUS04
 -- | --
-Nome | Pagamento da aula
+Nome |  Visualização das Aulas
 Sumario | Visualizar todas as aulas
 Pré-condição | As aulas estarem agendadas.
 Pós-condição | As aulas terem sido realizadas.
