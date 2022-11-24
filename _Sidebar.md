@@ -25,4 +25,4 @@
  * [View CUS02 - Analise do Agendamento](https://github.com/GikaEllero/Dance-Connect/wiki/View-CUS02)
  * [View CUS03 - Pagamento da Aula](https://github.com/GikaEllero/Dance-Connect/wiki/View-CUS03)
  * [View CUS04 - Visualização das Aulas](https://github.com/GikaEllero/Dance-Connect/wiki/View-CUS04)
- * [View CUS05 - Confirmação da Aula Realizada](https://github.com/GikaEllero/Dance-Connect/wiki/Diagramas-de-Caso-de-Uso#cus05)
+ * [View CUS05 - Confirmação da Aula Realizada](https://github.com/GikaEllero/Dance-Connect/wiki/View-CUS05)
